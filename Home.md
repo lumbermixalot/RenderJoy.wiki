@@ -17,4 +17,14 @@ multi-pass pipelines at runtime, only limited by your imagination.
 2. The main renderer of O3DE is ATOM. ATOM is modular and data-driven, allowing developers to create custom render pipelines with ease.  
 **RenderJoy** is an opportunity to showcase such flexibility.
 
+***
+
+Before delving into how to use RenderJoy, take a look at some snapshots of the demos available in the companion **RenderJoyDemoProject**:
+[[Examples Available In RenderJoyDemoProject]]
+
+
+
+
+
+
 ---
