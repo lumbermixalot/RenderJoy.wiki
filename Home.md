@@ -50,8 +50,9 @@ This component is used to provide an input, read only, texture that represents t
 ![RenderJoy Settings component](https://github.com/lumbermixalot/RenderJoy/blob/main/WikiMedia/Components/RenderJoy_Settings.png)  
 This component is useful to define the dimensions, in pixels, of the RenderJoy Viewport.
 
-
-
-
-
 ---
+
+# How To Use RenderJoy
+1. Open the Editor
+2. Create a new Level or Open one of the existing sample levels provided with **RenderJoyDemo** project.
+3. Open the RenderJoy Viewport from the menu: Tools -> Other -> RenderJoy
