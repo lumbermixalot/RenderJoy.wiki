@@ -58,4 +58,5 @@ This component is useful to define the dimensions, in pixels, of the RenderJoy V
   
 ---
 
-# User Guide: Designing A Multi-Pass Render Pipeline With RenderJoy
+# User Guide: Designing A Multi-Pass Render Pipeline With RenderJoy  
+[[User Guide: Designing A Multi Pass Render Pipeline With RenderJoy]]
