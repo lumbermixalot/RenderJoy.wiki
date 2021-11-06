@@ -39,14 +39,14 @@ This component is used to load an input, read only, static texture. It can be as
 ***
 
 
-**RenderJoy Keyboard**   
+**RenderJoy Keyboard**  [[The "RenderJoy Keyboard" Component]]  
 ![RenderJoy Keyboard component](https://github.com/lumbermixalot/RenderJoy/blob/main/WikiMedia/Components/RenderJoy_Keyboard.png)  
 This component is used to provide an input, read only, texture that represents the current state of the keyboard buttons. It can be assigned to one of the 4 *Input Channels* of a **RenderJoy Pass** component.
 
 ***
 
 
-**RenderJoy Settings**  
+**RenderJoy Settings**  [[The "RenderJoy Settings" Component]]  
 ![RenderJoy Settings component](https://github.com/lumbermixalot/RenderJoy/blob/main/WikiMedia/Components/RenderJoy_Settings.png)  
 This component is useful to define the dimensions, in pixels, of the RenderJoy Viewport.
 
