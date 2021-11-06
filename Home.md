@@ -21,7 +21,25 @@ multi-pass pipelines at runtime, only limited by your imagination.
 
 Before delving into how to use RenderJoy, take a look at some snapshots of the demos available in the companion **RenderJoyDemoProject**:
 [[Examples Available In RenderJoyDemoProject]]
+  
 
+# Fundamentals
+RenderJoy is useful to write multi-pass render pipelines made of Pixel Shaders. In the O3DE Editor, the following Components are available to design such pipelines:  
+## RenderJoy Pass
+
+This is the core component, and, at least one of these is needed to create a RenderJoy pipeline. All other components are optional.
+
+
+## RenderJoy Texture
+
+This component is used to load an input, read only, static texture. It can be assigned to one of the 4 *Input Channels* of a **RenderJoy Pass** component.
+
+## RenderJoy Keyboard
+
+This component is used to provide an input, read only, texture that represents the current state of the keyboard buttons. It can be assigned to one of the 4 *Input Channels* of a **RenderJoy Pass** component.
+
+## RenderJoy Settings
+This component is useful to define the dimensions, in pixels, of the RenderJoy Viewport.
 
 
 
