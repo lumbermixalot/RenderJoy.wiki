@@ -25,7 +25,7 @@ Before delving into how to use RenderJoy, take a look at some snapshots of the d
 
 # Fundamentals
 RenderJoy is useful to write multi-pass render pipelines made of Pixel Shaders. In the O3DE Editor, the following Components are available to design such pipelines:  
-**RenderJoy Pass**  
+**RenderJoy Pass**  [[The "RenderJoy Pass" Component]]
 ![RenderJoy Pass component](https://github.com/lumbermixalot/RenderJoy/blob/main/WikiMedia/Components/RenderJoy_Pass.png)  
 This is the core component, and, at least one of these is needed to create a RenderJoy pipeline. All other components are optional.
 
