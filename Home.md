@@ -32,7 +32,7 @@ This is the core component, and, at least one of these is needed to create a Ren
 ***
 
 
-**RenderJoy Texture**  
+**RenderJoy Texture**  [[The "RenderJoy Texture" Component]]  
 ![RenderJoy Texture component](https://github.com/lumbermixalot/RenderJoy/blob/main/WikiMedia/Components/RenderJoy_Texture.png)  
 This component is used to load an input, read only, static texture. It can be assigned to one of the 4 *Input Channels* of a **RenderJoy Pass** component.
 
