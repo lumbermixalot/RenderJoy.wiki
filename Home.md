@@ -59,7 +59,7 @@ This component is useful to define the dimensions, in pixels, of the RenderJoy V
 ---
 
 # User Guides
-## Writing A Single Pass Render Joy Pipeline
+## Hello World Shader
 [[User Guide: Hello World]]  
  
 ## Multi-Pass Render Pipeline  
