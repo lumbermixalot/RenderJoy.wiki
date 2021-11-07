@@ -47,10 +47,9 @@ Simply copy any of the provided .shader files provided in "RenderJoy\Gem\Assets\
 Example:  
 Let's say you have a game project at "D:\GIT\MyGame\".  
 Create a file named "MyDemo.azsl" in the folder "D:\GIT\MyGame\Assets\".  
-Make "MyShader.shader" file in the folder "D:\GIT\MyGame\Assets\", with the following content:
+Make "MyShader.shader" file in the folder "D:\GIT\MyGame\Assets\", with the following content:  
 > { 
 >     "Source" : "MyDemo.azsl",
-
 >     "DepthStencilState" : 
 >     {
 >         "Depth" : 
@@ -62,7 +61,6 @@ Make "MyShader.shader" file in the folder "D:\GIT\MyGame\Assets\", with the foll
 >             "Enable" : false
 >         }
 >     },
-
 >     "ProgramSettings":
 >     {
 >       "EntryPoints":
@@ -77,6 +75,7 @@ Make "MyShader.shader" file in the folder "D:\GIT\MyGame\Assets\", with the foll
 >         }
 >       ]
 >     }   
-> }
+> }  
+
 
 
