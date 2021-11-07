@@ -36,7 +36,7 @@ This is a complete AZSL file that will produce a Red output texture, and if the 
 > PSOutput MainPS(VSOutput IN)  
 > {  
 >     PSOutput OUT;  
->     OUT.m_color = float4(1, 0, 0, 0);
+>     OUT.m_color = float4(1, 0, 0, 0);  
 >     return OUT;  
 > }  
 
