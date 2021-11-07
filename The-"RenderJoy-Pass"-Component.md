@@ -86,3 +86,13 @@ The same shader inputs available in ShaderToy, are also available in RenderJoy.
 Granted, by virtue of the conventions of AZSL, the shader inputs are encapsulated inside the RenderJoyPassSrg.  
 When you include &lt;RenderJoy/RenderJoyPassSrg.azsli&gt;, you are referencing the file:  
 [RenderJoyPassSrg.azsli](https://github.com/lumbermixalot/RenderJoy/blob/main/Gem/Assets/ShaderLib/RenderJoy/RenderJoyPassSrg.azsli)  
+  
+## For C++ aficionados
+The source code of the "RenderJoy Pass" component is located at:
+https://github.com/lumbermixalot/RenderJoy/blob/main/Gem/Code/Source/Components/RenderJoyPassEditorComponent.cpp  
+https://github.com/lumbermixalot/RenderJoy/blob/main/Gem/Code/Source/Components/RenderJoyPassEditorComponent.h  
+
+In turn, the "RenderJoy Pass" component materializes as an Atom RenderPass in the class:  
+https://github.com/lumbermixalot/RenderJoy/blob/main/Gem/Code/Source/RenderJoyTrianglePass.cpp  
+https://github.com/lumbermixalot/RenderJoy/blob/main/Gem/Code/Source/RenderJoyTrianglePass.h  
+  
