@@ -43,8 +43,9 @@ PSOutput MainPS(VSOutput IN)
 </p></pre>  
   
 ### The "<another_name>.shader" File
-The .shader file is the source asset file that defines where is the code (The main AZSL file) and the name of the entry function pixel shader. It also defines the name of the entry function vertex shader, but this shader is not exposed to the RenderJoy developer. Suffice to say that the Vertex Shader simply deals with a single triangle that covers the whole screen.  
-Simply copy any of the provided .shader files provided in "RenderJoy\Gem\Assets\Shaders\" to your game project, next to the AZSL file you created above, 
+The .shader file is the source asset file that defines where is the code (The main AZSL file) and the name of the entry function pixel shader. It also defines the name of the entry function vertex shader, but this shader is not exposed to the RenderJoy developer.  
+Suffice to say that the Vertex Shader simply deals with a single triangle that covers the whole screen.  
+Simply copy any of the provided .shader files located in "RenderJoy\Gem\Assets\Shaders\" to your game project, next to the AZSL file you created above, 
  "<some_name>.azsl". Edit the .shader file and make sure the **"Source" property** is "<some_name>.azsl".  
 Example:  
 Let's say you have a game project at "D:\GIT\MyGame\".  
