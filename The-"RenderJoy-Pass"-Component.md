@@ -77,7 +77,4 @@ Make "MyShader.shader" file in the folder "D:\GIT\MyGame\Assets\", with the foll
           ]  
         }  
     }  
-<p/><pre/>  
-
-
-
+</p></pre>  
