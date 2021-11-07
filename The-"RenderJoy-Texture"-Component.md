@@ -8,5 +8,3 @@ To use this component, simply add a new Entity to your level, give it a unique n
 The code for the "RenderJoy Texture" component is located at:  
 https://github.com/lumbermixalot/RenderJoy/blob/main/Gem/Code/Source/Components/RenderJoyTextureEditorComponent.cpp  
 https://github.com/lumbermixalot/RenderJoy/blob/main/Gem/Code/Source/Components/RenderJoyTextureEditorComponent.h  
-
-The
