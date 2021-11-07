@@ -17,7 +17,7 @@ Two files are needed, at a minimum, in order to provide a shader to the "RenderJ
 1. A "<some_name>.azsl" file.
 2. A "<another_name>.shader" file.
 ### The "<some_name>.azsl" File
-The AZSL file contains the *real* code. For a functional shader, you'd need at a minimum:
+The AZSL file contains the *real* code. For a functional shader, you'd need at a minimum:  
 `#include <RenderJoy/RenderJoyPassSrg.azsli>`  
   
 Provide a pixel shader entry function with the following structure:  
