@@ -8,7 +8,7 @@ These are the fields of the component:
     * RenderJoy Pass
     * RenderJoy Texture
     * RenderJoy Keyboard
-* **The Output Pass**: If enabled, the output texture of this pass will become visible in the RenderJoy Viewport. **One and only one** Entity can have a **RenderJoy Pass** component with this flag enabled.  
+* **The Output Pass**: If enabled, the output texture of this pass will become visible in the RenderJoy Viewport. **One and only one** Entity must have a **RenderJoy Pass** component with this flag enabled.  
 > * When this checkbox in enabled, the pixel format of the output texture will depend whether HDR is enabled or not for your monitor. If HDR is disabled, the pixel format will be, most likely, R8G8B8A8_UNORM. When HDR is enabled the pixel format will be  R10G10B10A2_UNORM.  
 > * When this checkbox in disabled, the pixel format of the output texture will be R32G32B32A32_FLOAT.
 
