@@ -39,8 +39,44 @@ This is a complete AZSL file that will produce a Red output texture, and if the 
 >     OUT.m_color = float4(1, 0, 0, 0);  
 >     return OUT;  
 > }  
+  
+### The "<another_name>.shader" File
+The .shader file is the source asset file that defines where is the code (The main AZSL file) and the name of the entry function pixel shader. It also defines the name of the entry function vertex shader, but this shader is not exposed to the RenderJoy developer. Suffice to say that the Vertex Shader simply deals with a single triangle that covers the whole screen.  
+Simply copy any of the provided .shader files provided in "RenderJoy\Gem\Assets\Shaders\" to your game project, next to the AZSL file you created above, 
+ "<some_name>.azsl". Edit the .shader file and make sure the **"Source" property** is "<some_name>.azsl".  
+Example:  
+Let's say you have a game project at "D:\GIT\MyGame\".  
+Create a file named "MyDemo.azsl" in the folder "D:\GIT\MyGame\Assets\".  
+Make "MyShader.shader" file in the folder "D:\GIT\MyGame\Assets\", with the following content:
+> { 
+>     "Source" : "MyDemo.azsl",
 
+>     "DepthStencilState" : 
+>     {
+>         "Depth" : 
+>         { 
+>             "Enable" : false 
+>         },
+>         "Stencil" :
+>         {
+>             "Enable" : false
+>         }
+>     },
 
- 
+>     "ProgramSettings":
+>     {
+>       "EntryPoints":
+>       [
+>         {
+>           "name": "MainVS",
+>           "type": "Vertex"
+>         },
+>         {
+>           "name": "MainPS",
+>           "type": "Fragment"
+>         }
+>       ]
+>     }   
+> }
 
 
