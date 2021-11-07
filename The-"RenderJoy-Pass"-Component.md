@@ -19,16 +19,15 @@ Two files are needed, at a minimum, in order to provide a shader to the "RenderJ
 ### The "<some_name>.azsl" File
 The AZSL file contains the *real* code. For a functional shader, you'd need at a minimum:
 > `#include <RenderJoy/RenderJoyPassSrg.azsli>`  
+  
 Provide a pixel shader entry function with the following structure:  
 > `PSOutput MainPS(VSOutput IN)
 {
     PSOutput OUT;
-    
     ...
     // All your code goes here, the final pixel color should be assigned to
-    // OUT.m_color = float4(0, 0, 0, 0); 
+    // OUT.m_color
     ...
-
     return OUT;
 }` 
 
