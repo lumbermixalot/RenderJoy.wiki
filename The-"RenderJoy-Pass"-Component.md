@@ -48,7 +48,7 @@ Example:
 Let's say you have a game project at "D:\GIT\MyGame\".  
 Create a file named "MyDemo.azsl" in the folder "D:\GIT\MyGame\Assets\".  
 Make "MyShader.shader" file in the folder "D:\GIT\MyGame\Assets\", with the following content:  
-    {  
+    <p>{  
         "Source" : "MyDemo.azsl",  
         "DepthStencilState" :  
         {  
@@ -75,7 +75,7 @@ Make "MyShader.shader" file in the folder "D:\GIT\MyGame\Assets\", with the foll
             }  
           ]  
         }  
-    }  
+    }<p>  
 
 
 
