@@ -85,5 +85,4 @@ Let's say you have a game project at "D:\GIT\MyGame\".
 The same shader inputs available in ShaderToy, are also available in RenderJoy.  
 Granted, by virtue of the conventions of AZSL, the shader inputs are encapsulated inside the RenderJoyPassSrg.  
 When you include &lt;RenderJoy/RenderJoyPassSrg.azsli&gt;, you are referencing the file:  
-
- 
+[RenderJoyPassSrg.azsli](https://github.com/lumbermixalot/RenderJoy/blob/main/Gem/Assets/ShaderLib/RenderJoy/RenderJoyPassSrg.azsli)  
