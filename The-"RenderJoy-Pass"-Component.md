@@ -33,7 +33,7 @@ Provide a pixel shader entry function with the following structure:
   
 This is a complete AZSL file that will produce a Red output texture, and if the **The Output Pass** checkbox is enabled, the RenderJoy Viewport will be Red.  
 <pre><p>  
-#include <RenderJoy/RenderJoyPassSrg.azsli>  
+#include \<RenderJoy/RenderJoyPassSrg.azsli\>  
 PSOutput MainPS(VSOutput IN)  
 {  
     PSOutput OUT;  
