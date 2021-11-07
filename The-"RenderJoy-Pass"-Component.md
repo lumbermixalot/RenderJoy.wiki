@@ -21,7 +21,8 @@ The AZSL file contains the *real* code. For a functional shader, you'd need at a
 `#include <RenderJoy/RenderJoyPassSrg.azsli>`  
   
 Provide a pixel shader entry function with the following structure:  
-`PSOutput MainPS(VSOutput IN)  
+`
+PSOutput MainPS(VSOutput IN)  
 {  
     PSOutput OUT;  
     ...  
@@ -29,7 +30,8 @@ Provide a pixel shader entry function with the following structure:
     // OUT.m_color  
     ...  
     return OUT;  
-}`  
+}
+`  
  
 
 
