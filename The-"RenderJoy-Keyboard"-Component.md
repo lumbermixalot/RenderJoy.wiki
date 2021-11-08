@@ -10,3 +10,8 @@ The output texture that represents the state of all the keyboard keys has the fo
 > * Row 0: contain the current state of the 256 keys.  
 > * Row 1: contains Keypress. The time the value of this row remains enabled is controlled by the **Clear Key Pressed Wait Time** field in the component.  
 > * Row 2: contains a toggle for every key.  
+  
+## For C++ Aficionados
+The code is located:  
+https://github.com/lumbermixalot/RenderJoy/blob/main/Gem/Code/Source/Components/RenderJoyKeyboardEditorComponent.cpp  
+https://github.com/lumbermixalot/RenderJoy/blob/main/Gem/Code/Source/Components/RenderJoyKeyboardEditorComponent.h  
