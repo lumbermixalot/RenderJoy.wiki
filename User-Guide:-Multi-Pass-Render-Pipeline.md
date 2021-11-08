@@ -6,5 +6,6 @@ Here is a picture of an arbitrary render pipeline that highlights how complex an
 Here are some takeaways from the picture above:  
 * There's one Entity for each RenderJoy Component. An Entity can not have more than one RenderJoy component, even if the components are different.
 * In O3DE, Entities always carry a Transform Component. Don't worry about it. RenderJoy doesn't make use of it. The Transform component can not be removed, so assume it doesn't exist.
-* One and Only One, **RenderJoy Pass** component can be the output pass for the RenderJoy Viewport.
+* One and Only One, **RenderJoy Pass** component can be the output pass for the RenderJoy Viewport. See the far right Entity, whose **RenderJoy Pass** component has the **"The Output Pass"** checkbox enabled.  
+
   
