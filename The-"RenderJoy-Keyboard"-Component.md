@@ -7,6 +7,6 @@ The output texture that represents the state of all the keyboard keys has the fo
 * Dimensions: 256x3 pixels.
 * Pixel format: AZ::RHI::Format::R8_UNORM.
 * Key State Encoding: The Column Index represents the JavaScript virtual key code of the key, which is equivalent to `QKeyEvent::nativeVirtualKey() & 0xFF`.
-> Row 0: contain the current state of the 256 keys. 
-> Row 1: contains Keypress. The time the value of this row remains enabled is controlled by the **Clear Key Pressed Wait Time** field in the component.
-> Row 2: contains a toggle for every key.
+> Row 0: contain the current state of the 256 keys.  
+> Row 1: contains Keypress. The time the value of this row remains enabled is controlled by the **Clear Key Pressed Wait Time** field in the component.  
+> Row 2: contains a toggle for every key.  
