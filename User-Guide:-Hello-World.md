@@ -2,8 +2,8 @@
 2. (Optional) Remove the default Entity (and all of its Child Entities) called "Atom Default Environment".
 3. Create a new Entity.
 4. Add a "RenderJoy Pass" Component to the new Entity.
-> 4.1. In the "RenderJoy Pass" Component select this Shader available in the **RenderJoy Gem**:  "ShaderToyDefault.shader".
-> 4.2. In the "RenderJoy Pass" Component enable **"The Output Pass"** checkbox.
+> 4.1. In the "RenderJoy Pass" Component select this Shader available in the **RenderJoy Gem**:  "ShaderToyDefault.shader".  
+> 4.2. In the "RenderJoy Pass" Component enable **"The Output Pass"** checkbox.  
 <!-- -->  
 5. To view the RenderJoy Viewport, in the Editor, open the menu: Tools -> Other -> RenderJoy.
   
