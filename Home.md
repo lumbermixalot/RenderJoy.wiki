@@ -17,6 +17,9 @@ multi-pass pipelines at runtime, only limited by your imagination.
 2. The main renderer of O3DE is ATOM. ATOM is modular and data-driven, allowing developers to create custom render pipelines with ease.  
 **RenderJoy** is an opportunity to showcase such flexibility.
 
+3. Starting with **RenderJoy 2.0** you can now render as many shader effects as your machine can take. Each shader effect can run indenpendently as billboards floating in the main viewport of O3DE. This is really great to compare and debug (with WinPix or RenderDoc) the performance of several shaders running concurrently. Here is a screenshot of 7 shader effects, each one rendering into its own billboard...  
+
+![Seven Shaders]((https://github.com/lumbermixalot/RenderJoy/blob/main/WikiMedia/seven_billboards.png)
 ***
 
 Before delving into how to use RenderJoy, take a look at some snapshots of the demos available in the companion **RenderJoyDemoProject**:
