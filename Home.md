@@ -36,38 +36,11 @@ Here is a table of the main components provided by the RenderJoy Gem, and their 
 | [[The RenderJoy Texture Component]] ![](https://github.com/lumbermixalot/RenderJoy/blob/main/WikiMedia/Components/RenderJoy_Texture.png) | Select Input For iChannelX in Textures tab ![](https://github.com/lumbermixalot/RenderJoy/blob/main/WikiMedia/Components/ShaderToy_Textures.png) |
 | [[The RenderJoy Keyboard Component]] ![](https://github.com/lumbermixalot/RenderJoy/blob/main/WikiMedia/Components/RenderJoy_Keyboard.png) | Select Input For iChannelX in Misc tab (Keyboard) ![](https://github.com/lumbermixalot/RenderJoy/blob/main/WikiMedia/Components/ShaderToy_Misc_Keyboard.png) |
   
-
-RenderJoy is useful to write multi-pass render pipelines made of Pixel Shaders. In the O3DE Editor, the following Components are available to design such pipelines:  
-**RenderJoy Pass**  [[The "RenderJoy Pass" Component]]  
-![RenderJoy Pass component](https://github.com/lumbermixalot/RenderJoy/blob/main/WikiMedia/Components/RenderJoy_Pass.png)  
-This is the core component, and, at least one of these is needed to create a RenderJoy pipeline. All other components are optional.
-
-***
-
-
-**RenderJoy Texture**  [[The "RenderJoy Texture" Component]]  
-![RenderJoy Texture component](https://github.com/lumbermixalot/RenderJoy/blob/main/WikiMedia/Components/RenderJoy_Texture.png)  
-This component is used to load an input, read only, static texture. It can be assigned to one of the 4 *Input Channels* of a **RenderJoy Pass** component.
-
-***
-
-
-**RenderJoy Keyboard**  [[The "RenderJoy Keyboard" Component]]  
-![RenderJoy Keyboard component](https://github.com/lumbermixalot/RenderJoy/blob/main/WikiMedia/Components/RenderJoy_Keyboard.png)  
-This component is used to provide an input, read only, texture that represents the current state of the keyboard buttons. It can be assigned to one of the 4 *Input Channels* of a **RenderJoy Pass** component.
-
-***
-
-
-**RenderJoy Settings**  [[The "RenderJoy Settings" Component]]  
-![RenderJoy Settings component](https://github.com/lumbermixalot/RenderJoy/blob/main/WikiMedia/Components/RenderJoy_Settings.png)  
-This component is useful to define the dimensions, in pixels, of the RenderJoy Viewport.  
-  
 ---
 # How To Use RenderJoy
 1. Open the O3DE Editor.
 2. Create a new Level or Open one of the existing sample levels provided with **RenderJoyDemoProject**.
-3. Open the RenderJoy Viewport from the menu: Tools -> Other -> RenderJoy.  
+3. If creating a new level, You'll need at least one **RenderJoy Shader** component, connected to a **RenderJoy Billboard** component. 
   
 ---
 
