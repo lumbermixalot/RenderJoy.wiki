@@ -2,7 +2,7 @@ This is the most important component provided by the RenderJoy Gem. But at a min
   
 Its ShaderToy equivalent depends on whether this entity is connected to a [[RenderJoy Billboard|The RenderJoy Billboard Component]] Component or to another **RenderJoy Shader** Component.  
    
-In particular, when the entity that owns this component is connected to the "RenderJoy Billboard"."RenderJoy Shader" attribute, this shader becomes the ShaderToy "Image" main shader. But if this entity is connected to one of the four "Input Channels" of another RenderJoy Shader Component, then the shader behaves like a "Buffer A", "Buffer B", "Buffer C" or "Buffer D" ShaderToy shader.
+In particular, when the entity that owns this component is connected to the "RenderJoy Billboard"."RenderJoy Shader" attribute, this shader becomes the ShaderToy "Image" main shader. But if this entity is connected to one of the four "Input Channels" of another RenderJoy Shader Component, then the shader behaves like a "Buffer A", "Buffer B", "Buffer C" or "Buffer D" ShaderToy shader.  
 ![RenderJoy Shader component](https://github.com/lumbermixalot/RenderJoy/blob/main/WikiMedia/Components/RenderJoy_Shader.png)
   
 These are the fields of the component:  
