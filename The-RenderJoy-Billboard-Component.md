@@ -3,4 +3,12 @@ This is the component that defines how to display the texture produced by a Rend
   
 On its own, this component doesn't do much, but if the *RenderJoy Shader* attribute points to an entity that owns a [[RenderJoy Shader|The RenderJoy Shader Component]] component, then "magic" happens and the shader effect becomes visible.  
 
+# Attributes (or properties) Of The RenderJoy Billboard Component
+* **RenderJoy Shader**: Defines the entity,  that owns a [[RenderJoy Shader|The RenderJoy Shader Component]] component. This entity "produces" the texture(or image) that is rendered by the shader. This component simply displays said texture.  
+* **Display Mode**: This is a ComboBox with two options: *Billboard* or *Flatscreen*.  
+    * *Billboard*: The texture renders as a billboard (a two triangles mesh) in World Space.
+        * *Billboard Options*:
+            * *Always Face Camera*: If enabled (default) the billboard will always face the camera. If disabled, the billboard will be oriented according to the data in the Transform component.  
+
+
  
