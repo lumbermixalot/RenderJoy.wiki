@@ -109,10 +109,10 @@ In particular you can see these macros that preserve the naming convention of th
   
 ## For C++ aficionados
 The source code of the "RenderJoy Shader" component is located at:  
-[RenderJoyShaderComponentController.cpp](Gem/Code/Source/Components/RenderJoyShaderComponentController.cpp)  
-[RenderJoyShaderComponentController.h](Gem/Code/Source/Components/RenderJoyShaderComponentController.h)  
+[RenderJoyShaderComponentController.cpp](https://github.com/lumbermixalot/RenderJoy/blob/main/Gem/Code/Source/Components/RenderJoyShaderComponentController.cpp)  
+[RenderJoyShaderComponentController.h](https://github.com/lumbermixalot/RenderJoy/blob/main/Gem/Code/Source/Components/RenderJoyShaderComponentController.h)  
   
 In turn, the "RenderJoy Shader" component becomes a subclass of AZ::RPI::RenderPass:  
-[RenderJoyShaderPass.cpp](Gem/Code/Source/Render/RenderJoyShaderPass.cpp)  
-[RenderJoyShaderPass.h](Gem/Code/Source/Render/RenderJoyShaderPass.h)  
+[RenderJoyShaderPass.cpp](https://github.com/lumbermixalot/RenderJoy/blob/main/Gem/Code/Source/Render/RenderJoyShaderPass.cpp)  
+[RenderJoyShaderPass.h](https://github.com/lumbermixalot/RenderJoy/blob/main/Gem/Code/Source/Render/RenderJoyShaderPass.h)  
   
