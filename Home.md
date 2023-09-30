@@ -29,9 +29,9 @@ Before delving into how to use RenderJoy, take a look at some snapshots of the d
 # Fundamentals
 Here is a table of the main components provided by the RenderJoy Gem, and their equivalents in ShaderToy:  
 
-| Syntax      | Description |
+| RenderJoy Component| ShaderToy Equivalent |
 | ----------- | ----------- |
-| Header      | Title       |
+| RenderJoy Billboard      | The ShaderToy Viewport       |
 | Paragraph   | Text        |
   
 
