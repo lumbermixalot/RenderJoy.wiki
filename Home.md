@@ -31,8 +31,8 @@ Here is a table of the main components provided by the RenderJoy Gem, and their 
 
 | RenderJoy Component | ShaderToy Equivalent |
 | :-----------: | :-----------: |
-| RenderJoy Billboard ![RenderJoy Billboard Component](https://github.com/lumbermixalot/RenderJoy/blob/main/WikiMedia/Components/RenderJoy_Billboard.png) | The ShaderToy Viewport ![ShaderToy Viewport](https://github.com/lumbermixalot/RenderJoy/blob/main/WikiMedia/Components/ShaderToy_RenderTarget.png) |
-| Paragraph   | Text        |
+| RenderJoy Billboard ![](https://github.com/lumbermixalot/RenderJoy/blob/main/WikiMedia/Components/RenderJoy_Billboard.png) | ShaderToy Viewport ![](https://github.com/lumbermixalot/RenderJoy/blob/main/WikiMedia/Components/ShaderToy_RenderTarget.png) |
+| RenderJoy Shader![](https://github.com/lumbermixalot/RenderJoy/blob/main/WikiMedia/Components/RenderJoy_Shader.png) | Image or "Buffer A" or "Buffer B" or "Buffer C" or "Buffer D" tabs ![](https://github.com/lumbermixalot/RenderJoy/blob/main/WikiMedia/Components/ShaderToy_Shader_Tabs.png) |
   
 
 RenderJoy is useful to write multi-pass render pipelines made of Pixel Shaders. In the O3DE Editor, the following Components are available to design such pipelines:  
