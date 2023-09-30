@@ -12,7 +12,7 @@ On its own, this component doesn't do much, but if the *RenderJoy Shader* attrib
     * *Flatscreen*: The texture renders as a square in screen space coordinates. If the *Flatscreen Options* are kept at default values, the texture will render in "fullscreen" mode, overtaking the whole viewport real estate.
         * *Scale X*: A scale value for the *Width* attribute.
         * *Scale Y*: A scale value for the *Height* attribute.
-        * *Pos X* and *Pos Y*: Position of the top left corner of the texture, relative to the top left corner of the viewport. Default value is (0.0, 0.0) respectivwly.
+        * *Pos X* and *Pos Y*: Position of the top left corner of the texture, relative to the top left corner of the viewport. Default value is (0.0, 0.0) respectively.
         * *Width*: Defines how wide the texture will be rendered relative to the Viewport width. Default value is 1.0, which means the texture will match the viewport width.
         * *Height*: Defines how tall the texture will be rendered relative to the Viewport height. Default value is 1.0, which means the texture will match the viewport height.
  
