@@ -40,7 +40,8 @@ Here is a table of the main components provided by the RenderJoy Gem, and their 
 # How To Use RenderJoy
 1. Open the O3DE Editor.
 2. Create a new Level or Open one of the existing sample levels provided with **RenderJoyDemoProject**.
-3. If creating a new level, You'll need at least one **RenderJoy Shader** component, connected to a **RenderJoy Billboard** component. 
+3. If creating a new level, You'll need at least one **RenderJoy Shader** component, connected to a **RenderJoy Billboard** component.
+4. You'll see a billboard (or several billboards) floating in the O3DE viewport, which displays the texture that is created by a RenderJoy Shader component.
   
 ---
 
