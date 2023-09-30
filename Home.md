@@ -32,9 +32,9 @@ Here is a table of the main components provided by the RenderJoy Gem, and their 
 | RenderJoy Component | ShaderToy Equivalent |
 | :-----------: | :-----------: |
 | [[The RenderJoy Billboard Component]] ![](https://github.com/lumbermixalot/RenderJoy/blob/main/WikiMedia/Components/RenderJoy_Billboard.png) | ShaderToy Viewport ![](https://github.com/lumbermixalot/RenderJoy/blob/main/WikiMedia/Components/ShaderToy_RenderTarget.png) |
-| RenderJoy Shader ![](https://github.com/lumbermixalot/RenderJoy/blob/main/WikiMedia/Components/RenderJoy_Shader.png) | Image or "Buffer A" or "Buffer B" or "Buffer C" or "Buffer D" tabs ![](https://github.com/lumbermixalot/RenderJoy/blob/main/WikiMedia/Components/ShaderToy_Shader_Tabs.png) |
-| RenderJoy Texture ![](https://github.com/lumbermixalot/RenderJoy/blob/main/WikiMedia/Components/RenderJoy_Texture.png) | Select Input For iChannelX in Textures tab ![](https://github.com/lumbermixalot/RenderJoy/blob/main/WikiMedia/Components/ShaderToy_Textures.png) |
-| RenderJoy Keyboard ![](https://github.com/lumbermixalot/RenderJoy/blob/main/WikiMedia/Components/RenderJoy_Keyboard.png) | Select Input For iChannelX in Misc tab (Keyboard) ![](https://github.com/lumbermixalot/RenderJoy/blob/main/WikiMedia/Components/ShaderToy_Misc_Keyboard.png) |
+| [[The RenderJoy Shader Component]] ![](https://github.com/lumbermixalot/RenderJoy/blob/main/WikiMedia/Components/RenderJoy_Shader.png) | Image or "Buffer A" or "Buffer B" or "Buffer C" or "Buffer D" tabs ![](https://github.com/lumbermixalot/RenderJoy/blob/main/WikiMedia/Components/ShaderToy_Shader_Tabs.png) |
+| [[The RenderJoy Texture Component]] ![](https://github.com/lumbermixalot/RenderJoy/blob/main/WikiMedia/Components/RenderJoy_Texture.png) | Select Input For iChannelX in Textures tab ![](https://github.com/lumbermixalot/RenderJoy/blob/main/WikiMedia/Components/ShaderToy_Textures.png) |
+| [[The RenderJoy Keyboard Component]] ![](https://github.com/lumbermixalot/RenderJoy/blob/main/WikiMedia/Components/RenderJoy_Keyboard.png) | Select Input For iChannelX in Misc tab (Keyboard) ![](https://github.com/lumbermixalot/RenderJoy/blob/main/WikiMedia/Components/ShaderToy_Misc_Keyboard.png) |
   
 
 RenderJoy is useful to write multi-pass render pipelines made of Pixel Shaders. In the O3DE Editor, the following Components are available to design such pipelines:  
