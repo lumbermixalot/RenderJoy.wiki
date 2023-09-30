@@ -31,7 +31,7 @@ Here is a table of the main components provided by the RenderJoy Gem, and their 
 
 | RenderJoy Component| ShaderToy Equivalent |
 | ----------- | ----------- |
-| RenderJoy Billboard      | The ShaderToy Viewport       |
+| RenderJoy Billboard !(RenderJoy Billboard Component)[https://github.com/lumbermixalot/RenderJoy/blob/main/WikiMedia/Components/RenderJoy_Billboard.png] | The ShaderToy Viewport !(ShaderToy Viewport)[https://github.com/lumbermixalot/RenderJoy/blob/main/WikiMedia/Components/ShaderToy_RenderTarget.png] |
 | Paragraph   | Text        |
   
 
