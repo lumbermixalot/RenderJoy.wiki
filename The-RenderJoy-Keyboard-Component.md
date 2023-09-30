@@ -20,3 +20,12 @@ But the real "brains" class is this one:
 [RenderJoyKeyboardTextureManager.cpp](https://github.com/lumbermixalot/RenderJoy/blob/main/Gem/Code/Source/Clients/RenderJoyKeyboardTextureManager.cpp)  
 [RenderJoyKeyboardTextureManager.h](https://github.com/lumbermixalot/RenderJoy/blob/main/Gem/Code/Source/Clients/RenderJoyKeyboardTextureManager.h)  
 
+## Sample level
+For details on how to use the Keyboard as an input texture to a shader you can see the ShaderToy original:  
+[ShaderToy Keyboard demo](https://www.shadertoy.com/view/lsXGzf).  
+In RenderJoy, there's this level with equivalent functionality:  
+[RenderJoy Keyboard demo location](https://github.com/lumbermixalot/RenderJoy/tree/main/DemoProject/Levels/Keyboard_Input_Demo).  
+Here is a screenshot from RenderJoy:  
+![Keyboard Demo](WikiMedia/keyboard.png)
+
+
