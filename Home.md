@@ -27,6 +27,12 @@ Before delving into how to use RenderJoy, take a look at some snapshots of the d
   
 
 # Fundamentals
+Here is a table of the main components provided by the RenderJoy Gem, and their equivalents in ShaderToy:
+| Syntax      | Description |
+| ----------- | ----------- |
+| Header      | Title       |
+| Paragraph   | Text        |
+
 RenderJoy is useful to write multi-pass render pipelines made of Pixel Shaders. In the O3DE Editor, the following Components are available to design such pipelines:  
 **RenderJoy Pass**  [[The "RenderJoy Pass" Component]]  
 ![RenderJoy Pass component](https://github.com/lumbermixalot/RenderJoy/blob/main/WikiMedia/Components/RenderJoy_Pass.png)  
