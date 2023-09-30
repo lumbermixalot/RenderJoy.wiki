@@ -18,7 +18,7 @@ In particular, when the entity that owns this component is connected to the [[Re
  
 
 ## How to write a shader for RenderJoy.
-Two files are needed, at a minimum, in order to provide a shader to the "RenderJoy Pass" component:
+Two files are needed, at a minimum, in order to provide a shader to the "RenderJoy Shader" component:
 1. A "<some_name>.azsl" file.
 2. A "<another_name>.shader" file.
 ### The "<some_name>.azsl" File
@@ -36,7 +36,7 @@ Provide a pixel shader entry function with the following structure:
 >     return OUT;  
 > }  
   
-This is a complete AZSL file that will produce a Red output texture, and if the **The Output Pass** checkbox is enabled, the RenderJoy Viewport will be Red.  
+This is a complete AZSL file that will produce a Solid Red output texture, and if the entity is connected to a [[RenderJoy Billboard|The RenderJoy Billboard Component]] component then a red billboard will be displayed.
 <pre><p>  
 #include &lt;RenderJoy/RenderJoyPassSrg.azsli&gt;  
 PSOutput MainPS(VSOutput IN)  
@@ -87,7 +87,7 @@ Let's say you have a game project at "D:\GIT\MyGame\".
 </p></pre>  
   
 ## Shader Inputs (aka The Shader Uniforms).
-The same shader inputs available in ShaderToy, are also available in RenderJoy.  
+The same shader uniforms available in ShaderToy, are also available in RenderJoy.  
 Granted, by virtue of the conventions of AZSL, the shader inputs are encapsulated inside the RenderJoyPassSrg.  
 When you include &lt;RenderJoy/RenderJoyPassSrg.azsli&gt;, you are referencing the file:  
 [RenderJoyPassSrg.azsli](https://github.com/lumbermixalot/RenderJoy/blob/main/Gem/Assets/ShaderLib/RenderJoy/RenderJoyPassSrg.azsli)  
