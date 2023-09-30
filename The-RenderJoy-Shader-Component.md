@@ -1,5 +1,5 @@
-The "RenderJoy Pass" Component is the most important component provided by the RenderJoy Gem.  
-To render into the RenderJoy Viewport, at a minimum, you only need one Entity with this component.  
+The "RenderJoy Shader" Component is the most important component provided by the RenderJoy Gem. But at a minimum you'll need one [[RenderJoy Billboard|The RenderJoy Billboard Component]] component to display the shader output in the O3DE viewport.
+  
 ![RenderJoy Pass component](https://github.com/lumbermixalot/RenderJoy/blob/main/WikiMedia/Components/RenderJoy_Pass.png)
   
 These are the fields of the component:  
