@@ -29,9 +29,9 @@ Before delving into how to use RenderJoy, take a look at some snapshots of the d
 # Fundamentals
 Here is a table of the main components provided by the RenderJoy Gem, and their equivalents in ShaderToy:  
 
-| RenderJoy Component| ShaderToy Equivalent |
-| ----------- | ----------- |
-| RenderJoy Billboard !(RenderJoy Billboard Component)[https://github.com/lumbermixalot/RenderJoy/blob/main/WikiMedia/Components/RenderJoy_Billboard.png] | The ShaderToy Viewport !(ShaderToy Viewport)[https://github.com/lumbermixalot/RenderJoy/blob/main/WikiMedia/Components/ShaderToy_RenderTarget.png] |
+| RenderJoy Component | ShaderToy Equivalent |
+| :-----------: | :-----------: |
+| RenderJoy Billboard ![RenderJoy Billboard Component](https://github.com/lumbermixalot/RenderJoy/blob/main/WikiMedia/Components/RenderJoy_Billboard.png) | The ShaderToy Viewport ![ShaderToy Viewport](https://github.com/lumbermixalot/RenderJoy/blob/main/WikiMedia/Components/ShaderToy_RenderTarget.png) |
 | Paragraph   | Text        |
   
 
