@@ -91,6 +91,21 @@ The same shader uniforms available in ShaderToy, are also available in RenderJoy
 Granted, by virtue of the conventions of AZSL, the shader inputs are encapsulated inside the RenderJoyPassSrg.  
 When you include &lt;RenderJoy/RenderJoyPassSrg.azsli&gt;, you are referencing the file:  
 [RenderJoyPassSrg.azsli](https://github.com/lumbermixalot/RenderJoy/blob/main/Gem/Assets/ShaderLib/RenderJoy/RenderJoyPassSrg.azsli)  
+In particular you can see these macros that preserve the naming convention of the shader constants(uniforms) defined by ShaderToy:  
+```cpp
+// Convenience macros to ease porting from ShaderToy
+#define iResolution PassSrg::m_resolution
+#define iTime PassSrg::m_time
+#define iTimeDelta PassSrg::m_timeDelta
+#define iFrame PassSrg::m_frame
+#define iFrameRate PassSrg::m_frameRate
+#define iMouse PassSrg::m_mouse
+#define iChannelResolution PassSrg::m_channelResolution
+#define iChannel0 PassSrg::m_channel0
+#define iChannel1 PassSrg::m_channel1
+#define iChannel2 PassSrg::m_channel2
+#define iChannel3 PassSrg::m_channel3
+```
   
 ## For C++ aficionados
 The source code of the "RenderJoy Pass" component is located at:
