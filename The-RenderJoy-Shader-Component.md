@@ -108,11 +108,11 @@ In particular you can see these macros that preserve the naming convention of th
 ```
   
 ## For C++ aficionados
-The source code of the "RenderJoy Pass" component is located at:
-https://github.com/lumbermixalot/RenderJoy/blob/main/Gem/Code/Source/Components/RenderJoyPassEditorComponent.cpp  
-https://github.com/lumbermixalot/RenderJoy/blob/main/Gem/Code/Source/Components/RenderJoyPassEditorComponent.h  
+The source code of the "RenderJoy Shader" component is located at:
+[RenderJoyShaderComponentController.cpp](Gem/Code/Source/Components/RenderJoyShaderComponentController.cpp)
+[RenderJoyShaderComponentController.h](Gem/Code/Source/Components/RenderJoyShaderComponentController.h)  
 
-In turn, the "RenderJoy Pass" component materializes as an Atom RenderPass in the class:  
-https://github.com/lumbermixalot/RenderJoy/blob/main/Gem/Code/Source/RenderJoyTrianglePass.cpp  
-https://github.com/lumbermixalot/RenderJoy/blob/main/Gem/Code/Source/RenderJoyTrianglePass.h  
+In turn, the "RenderJoy Shader" component becomes a subclass if AZ::RPI::RenderPass in the class:  
+[RenderJoyShaderPass.cpp](Gem/Code/Source/Render/RenderJoyShaderPass.cpp) 
+[RenderJoyShaderPass.h](Gem/Code/Source/Render/RenderJoyShaderPass.h) 
   
