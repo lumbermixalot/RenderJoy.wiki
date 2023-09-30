@@ -2,18 +2,20 @@ This is the most important component provided by the RenderJoy Gem. But at a min
   
 Its ShaderToy equivalent depends on whether this entity is connected to a [[RenderJoy Billboard|The RenderJoy Billboard Component]] Component or to another **RenderJoy Shader** Component.  
    
-In particular, when the entity that owns this component is connected to the "RenderJoy Billboard"."RenderJoy Shader" attribute, this shader becomes the ShaderToy "Image" main shader. But if this entity is connected to one of the four "Input Channels" of another RenderJoy Shader Component, then the shader behaves like a "Buffer A", "Buffer B", "Buffer C" or "Buffer D" ShaderToy shader.  
+In particular, when the entity that owns this component is connected to the [[RenderJoy Billboard|The RenderJoy Billboard Component]]."RenderJoy Shader" attribute, this shader becomes the ShaderToy "Image" main shader. But if this entity is connected to one of the four "Input Channels" of another **RenderJoy Shader** component, then the shader behaves like a "Buffer A", "Buffer B", "Buffer C" or "Buffer D" ShaderToy shader.  
 ![RenderJoy Shader component](https://github.com/lumbermixalot/RenderJoy/blob/main/WikiMedia/Components/RenderJoy_Shader.png)
   
-These are the fields of the component:  
-* **Shader**: Accepts a compiled *.shader (*.azshader) file.
-* **Input Channels**: Up to 4 input textures can be given to the shader specified in the **Shader** field. Each one of these sub fields accept an Entity Reference, where in turn those Entities must contain one of these components: 
-    * RenderJoy Pass
-    * RenderJoy Texture
-    * RenderJoy Keyboard
-* **The Output Pass**: If enabled, the output texture of this pass will become visible in the RenderJoy Viewport. **One and only one** Entity **must** have a **RenderJoy Pass** component with this flag enabled.  
-> * When this checkbox in enabled, the pixel format of the output texture will depend whether HDR is enabled or not for your monitor. If HDR is disabled, the pixel format will be, most likely, R8G8B8A8_UNORM. When HDR is enabled the pixel format will be  R10G10B10A2_UNORM.  
-> * When this checkbox in disabled, the pixel format of the output texture will be R32G32B32A32_FLOAT.  
+# Attributes (or properties) Of The RenderJoy Shader Component  
+* **Shader**: The shader asset that contains the shader code.
+* **Input Channels**: Up to 4 input texture attachments that can be given to the shader specified in the **Shader** field as one of the "iChannelX" SRVs. Each one of these sub fields accept an Entity Reference, where in turn those Entities must contain one of these components: 
+    * RenderJoy Shader
+    * [[RenderJoy Texture|The RenderJoy Texture Component]]
+    * [[RenderJoy Keyboard|The RenderJoy Keyboard Component]]
+* **Render Target Width**: Defines the width of the render target in pixels. Defaults to 0, which means that it will be as wide as the O3DE Viewport.
+* **Render Target Height**: Defines the height of the render target in pixels. Defaults to 0, which means that it will be as tall as the O3DE Viewport.
+* **Render Target Format**: Defines the pixel format of the render target. Defaults to R32G32B32A32_FLOAT, which is the same default as ShaderToy (Float32 per color component).
+* **Save To Disk**: This is a unique feature of RenderJoy not available in ShaderToy. At anytime you can save an image file that represents the current frame of the render target texture. Very convenient for debugging or sharing a screenshot. Supports DDS and PNG files. Keep in mind that PNG only works if the **Render Target Format** is R8G8B8A8_UNORM. Simply click the **Capture Save** button.
+ 
 
 ## How to write a shader for RenderJoy.
 Two files are needed, at a minimum, in order to provide a shader to the "RenderJoy Pass" component:
