@@ -1,4 +1,4 @@
-**REMARK**: From the O3DE Editor menu, Run **Tools** ->  **RenderJoy Wizard**. It will popup the wizard dialog which will do all the steps mentioned below with a single push of the ** "Run Wizard"** button. enjoy!
+**REMARK**: From the O3DE Editor menu, Run **Tools** ->  **RenderJoy Wizard**. It will popup the wizard dialog which will do all the steps mentioned below with a single push of the **"Run Wizard"** button. enjoy!
 
 1. Create a new Level.
 2. (Optional, not necessary at all) Remove the default Entity (and all of its Child Entities) called "Atom Default Environment".
