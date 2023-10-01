@@ -1,10 +1,10 @@
-# Welcome to the RenderJoy wiki!
-
 # TL;DR To Create Your Own RenderJoy Shader
 If you installed the RenderJoy Gem in your project, or you want to start creating shaders using the DemoProject then...  
-In the O3DE Editor, **Tools** -> **RenderJoy Wizard**. The wizard dialog should pop up. Type the name of your new shader. Let's say **HelloWorld**, and click the **Run Wizard** button. Enjoy!
+In the O3DE Editor, **Tools** -> **RenderJoy Wizard**. The wizard dialog should pop up. Type the name of your new shader. Let's say **HelloWorld**, and click the **Run Wizard** button. Enjoy!  
+![](https://github.com/lumbermixalot/RenderJoy/blob/main/WikiMedia/shader_wizard.png)  
+  
 
-
+# Welcome to the RenderJoy wiki!
 This user guide assumes you have compiled the O3DE *Editor*, with the **RenderJoy** gem enabled for a particular game project.
 Follow the *README.md* provided at the root of the RenderJoy github repository for details.
 
