@@ -1,5 +1,7 @@
-**REMARK**: From the O3DE Editor menu, Run **Tools** ->  **RenderJoy Wizard**. It will popup the wizard dialog which will do all the steps mentioned below with a single push of the **"Run Wizard"** button. enjoy!
+**REMARK**: From the O3DE Editor menu, Run **Tools** ->  **RenderJoy Wizard**. It will popup the wizard dialog which will do all the steps mentioned below with a single push of the **"Run Wizard"** button. enjoy!  
+![](https://github.com/lumbermixalot/RenderJoy/blob/main/WikiMedia/shader_wizard.png)  
 
+# Back To This Tutorial
 1. Create a new Level.
 2. (Optional, not necessary at all) Remove the default Entity (and all of its Child Entities) called "Atom Default Environment".
 3. Create a new Entity. Optionally change its name. Let's day "My Shader".
